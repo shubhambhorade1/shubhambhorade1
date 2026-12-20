@@ -21,7 +21,7 @@
 ```javascript
 const shubham = {
   name     : "Shubham Bhorade",
-  role     : "Frontend Developer & BCA Student",
+  role     : "Web Developer & BCA Student",
   college  : "ASM CSIT College, Pimpri, Pune",
   learning : ["HTML", "CSS", "JavaScript", "C Programming"],
   certified: ["AWS Generative AI Foundations", "Infosys AI & Employability Skills"],
