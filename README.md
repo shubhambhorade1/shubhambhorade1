@@ -1,154 +1,147 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=200&section=header&text=Shubham%20Bhorade&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=BCA%20Student%20%E2%80%A2%20Frontend%20Developer%20%E2%80%A2%20AI%20Learner&descSize=18&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a5f,100:7dd3fc&height=220&section=header&text=Shubham%20Bhorade&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20BCA%20Student%20%E2%80%A2%20Web%20%2B%20AI&descSize=18&descColor=e2e8f0&descAlignY=60" width="100%" alt="Shubham Bhorade banner"/>
 
-<!-- Typing animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7dd3fc&center=true&vCenter=true&width=600&lines=Frontend+Developer+%F0%9F%92%BB;Web+Apps+%7C+UI+Design+%7C+C+Programming;AWS+Certified+%E2%98%81%EF%B8%8F;Open+to+Internships+%26+Roles+%F0%9F%9A%80;Building+real+things%2C+one+line+at+a+time+%E2%9C%A8)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=7DD3FC&center=true&vCenter=true&width=640&lines=Building+clean%2C+fast+web+apps;HTML+%7C+CSS+%7C+JavaScript+%7C+C+%7C+Python;AWS+Generative+AI+Certified;Open+to+internships%2C+fresher+roles+%26+freelance)](https://github.com/shubhambhorade1)
 
 <br/>
 
-<!-- Profile views & followers -->
-![Profile Views](https://komarev.com/ghpvc/?username=shubhambhorade1&color=7dd3fc&style=flat-square&label=Profile+Views)
-![GitHub followers](https://img.shields.io/github/followers/shubhambhorade1?color=7dd3fc&style=flat-square&logo=github&label=Followers)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7dd3fc?style=flat-square&logo=githubpages&logoColor=0d1117)](https://shubhambhorade1.github.io/My-portfolio-/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubham-bhorade)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bhoradeshubham16@gmail.com)
+![Followers](https://img.shields.io/github/followers/shubhambhorade1?style=flat-square&logo=github&color=7dd3fc&label=Followers)
 
 </div>
 
 ---
 
-## 👋 About Me
+## About Me
 
-```javascript
+I am a second-year **BCA** student at **ASM CSIT College, Pimpri, Pune**. I build web apps with HTML, CSS and JavaScript, and I am growing into a full-stack software developer with a focus on **web + AI**.
+
+```js
 const shubham = {
-  name     : "Shubham Bhorade",
-  role     : "Web Developer & BCA Student",
-  college  : "ASM CSIT College, Pimpri, Pune",
-  learning : ["HTML", "CSS", "JavaScript", "C Programming"],
+  name:      "Shubham Bhorade",
+  role:      "Software Developer (BCA, Year 2)",
+  college:   "ASM CSIT College, Pimpri, Pune",
+  stack:     ["HTML5", "CSS3", "JavaScript", "C", "Git/GitHub"],
+  learning:  ["Next.js", "Python", "AI-powered web apps"],
   certified: ["AWS Generative AI Foundations", "Infosys AI & Employability Skills"],
-  goal     : "Build clean, fast, user-friendly web experiences",
-  status   : "Open to Internships & Freelance Projects 🟢",
+  lookingFor: "Internships, fresher developer roles and freelance projects",
 };
 ```
 
-- 🎓 Pursuing **BCA** at ASM CSIT College, Pimpri, Pune
-- 💻 Passionate about **Web Developement** and **UI Design**
-- ☁️ **AWS Generative AI Foundations** certified
-- 🤖 Exploring the intersection of **Web + AI**
-- 🌐 Portfolio → [https://shubhambhorade1.github.io/My-portfolio-/)
-- 📬 Reach me at **bhoradeshubham16@gmail.com**
-- ⚡ Fun fact: I believe clean code is an art form
-
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
-### Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<img src="https://skillicons.dev/icons?i=html,css,js,c,python,nextjs,git,github,vscode&theme=dark" alt="Tech stack icons"/>
 
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=github-pages&logoColor=white)
+</div>
 
-### Certifications
-![AWS](https://img.shields.io/badge/AWS%20GenAI%20Foundations-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Infosys](https://img.shields.io/badge/Infosys%20AI%20%26%20Employability-007CC3?style=for-the-badge&logo=infosys&logoColor=white)
+| Area | Tools |
+|:--|:--|
+| **Frontend** | HTML5, CSS3, JavaScript |
+| **Programming** | C, Python (basic) |
+| **Learning now** | Next.js, AI-powered web apps |
+| **Tools** | Git, GitHub, GitHub Pages, VS Code |
+
+---
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>StudyAI Pro</h3>
+      <p>A full-stack AI SaaS portfolio project, built to show end-to-end product skills to recruiters.</p>
+      <sub><b>Focus:</b> Full-stack, AI</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>AI Dream Home Designer</h3>
+      <p>A planner that turns plot size, floors, rooms and budget into a home design idea.</p>
+      <sub><b>Focus:</b> AI, planning, UI</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/shubhambhorade1/modern-typing-speed-test">Modern Typing Speed Test</a></h3>
+      <p>A responsive typing test with live timer, WPM and accuracy tracking.</p>
+      <sub><b>Stack:</b> HTML, CSS, JavaScript &nbsp;|&nbsp; <a href="https://shubhambhorade1.github.io/modern-typing-speed-test/">Live demo</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/shubhambhorade1/expense-tracker">Expense Tracker</a></h3>
+      <p>A clean web app to add, manage and track daily expenses.</p>
+      <sub><b>Stack:</b> HTML, CSS, JavaScript &nbsp;|&nbsp; <a href="https://shubhambhorade1.github.io/expense-tracker/">Live demo</a></sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+<br/>
+
+- **Portfolio website** - dark glassmorphism design with animations. [Live](https://shubhambhorade1.github.io/My-portfolio-/) | [Code](https://github.com/shubhambhorade1/My-portfolio-)
+- **Budget Planner App** - plan and track a monthly budget (HTML, CSS, JavaScript)
+- **Simple Calculator** - basic calculator (HTML, CSS, JavaScript)
+- **Student Information System** - console app written in C
+
+</details>
+
+---
+
+## Currently Building
+
+| Project | What it is | Status |
+|:--|:--|:--|
+| **ResumeIQ** | An AI-powered ATS resume analyzer and builder. Upload a resume, get an ATS score, match it to a job description, and export a PDF. | Phase 1 (browser-only MVP) |
+| **Next.js Task Board** | A task board using Server Components, Server Actions with Zod validation, a REST API, a CLI script and tests. | In progress |
+
+---
+
+## Certifications
+
+<div align="center">
+
+![AWS](https://img.shields.io/badge/AWS-Generative%20AI%20Foundations-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Infosys](https://img.shields.io/badge/Infosys-AI%20%26%20Employability%20Skills-007CC3?style=flat-square)
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## GitHub Stats
 
 <div align="center">
 
-| 🖥️ Project | 📝 Description | 🔗 Live Demo |
-|:-----------|:--------------|:------------|
-| [**Modern Typing Speed Test**](https://github.com/shubhambhorade1/modern-typing-speed-test) | A responsive typing speed test with WPM, accuracy tracking and a live timer | [▶ Live Demo](https://shubhambhorade1.github.io/modern-typing-speed-test/) |
-| [**Expense Tracker**](https://github.com/shubhambhorade1/expense-tracker) | A web application for managing and tracking daily expenses with clean UI | [▶ Live Demo](https://shubhambhorade1.github.io/expense-tracker/) |
-
-</div>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=shubhambhorade1&show_icons=true&theme=tokyonight&border_color=1e3a5f&title_color=7dd3fc&icon_color=7dd3fc&text_color=e2e8f0&bg_color=0d1117&count_private=true" alt="GitHub stats"/>
+&nbsp;
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhambhorade1&layout=compact&theme=tokyonight&border_color=1e3a5f&title_color=7dd3fc&text_color=e2e8f0&bg_color=0d1117&langs_count=6" alt="Top languages"/>
 
 <br/>
 
-<!-- Project cards -->
-<div align="center">
-
-[![Typing Speed Test](https://github-readme-stats.vercel.app/api/pin/?username=shubhambhorade1&repo=modern-typing-speed-test&theme=tokyonight&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc)](https://github.com/shubhambhorade1/modern-typing-speed-test)
-[![Expense Tracker](https://github-readme-stats.vercel.app/api/pin/?username=shubhambhorade1&repo=expense-tracker&theme=tokyonight&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc)](https://github.com/shubhambhorade1/expense-tracker)
+<img src="https://streak-stats.demolab.com?user=shubhambhorade1&theme=tokyonight&border=1e3a5f&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc&background=0d1117&hide_border=false" width="70%" alt="GitHub streak"/>
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## Let's Connect
+
+I am open to **internships, fresher software developer roles and freelance projects**. The best way to reach me is email or LinkedIn.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=shubhambhorade1&show_icons=true&theme=tokyonight&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=ffffff&bg_color=0d1117&hide_border=false&count_private=true" height="180"/>
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhambhorade1&layout=compact&theme=tokyonight&border_color=7dd3fc&title_color=7dd3fc&text_color=ffffff&bg_color=0d1117&hide_border=false&langs_count=8" height="180"/>
-
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-shubhambhorade1-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shubhambhorade1)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shubham--bhorade-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubham-bhorade)
+[![Email](https://img.shields.io/badge/Email-bhoradeshubham16%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bhoradeshubham16@gmail.com)
 
 <br/>
-
-<!-- Streak Stats -->
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shubhambhorade1&theme=tokyonight&border=7dd3fc&ring=7dd3fc&fire=ff6b6b&currStreakLabel=7dd3fc&background=0d1117" width="70%"/>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-[![Shubham's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=shubhambhorade1&bg_color=0d1117&color=7dd3fc&line=7dd3fc&point=ffffff&area=true&hide_border=false&theme=tokyo-night)](https://github.com/shubhambhorade1)
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=shubhambhorade1&theme=tokyonight&column=6&margin-w=8&margin-h=8&no-bg=true&no-frame=false)](https://github.com/shubhambhorade1)
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-shubhambhorade1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shubhambhorade1)
-[![Email](https://img.shields.io/badge/Email-bhoradeshubham16%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhoradeshubham16@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Now-7dd3fc?style=for-the-badge&logo=githubpages&logoColor=white)](https://shubhambhorade1.github.io/My-portfolio-/)
-
-</div>
-
----
-
-<div align="center">
-
-
-
-<br/><br/>
 
 *"Building real things, one line at a time."*
 
-<!-- Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=120&section=footer&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,50:1e3a5f,100:0d1117&height=110&section=footer" width="100%" alt="Footer"/>
 
 </div>
