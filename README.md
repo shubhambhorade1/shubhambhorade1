@@ -31,7 +31,7 @@ const shubham = {
 ```
 
 - 🎓 Pursuing **BCA** at ASM CSIT College, Pimpri, Pune
-- 💻 Passionate about **Frontend Development** and **UI Design**
+- 💻 Passionate about **Web Developement** and **UI Design**
 - ☁️ **AWS Generative AI Foundations** certified
 - 🤖 Exploring the intersection of **Web + AI**
 - 🌐 Portfolio → [https://shubhambhorade1.github.io/My-portfolio-/)
